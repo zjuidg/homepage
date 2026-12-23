@@ -395,6 +395,7 @@
   {
     "id": "custmatcher",
     "category": "social-behavior",
+    "paper": "source/projects/custmatcher/custmatcher.pdf",
     "teaser": "source/projects/custmatcher/custmatcher.png",
     "title": "CustMatcher: Enhancing preference-driven people-to-people recommendation",
     "authors": [
