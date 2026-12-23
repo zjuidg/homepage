@@ -1,12 +1,12 @@
 # Publication category coding
 
-初始编码日期：2026-10-12；分类边界修订日期：2026-10-13。范围：`public/source/publications.json` 中现有的 204 篇论文。
+初始编码日期：2026-10-12；分类边界修订日期：2026-10-13。范围：`public/source/publications.json` 中现有的 206 篇论文。
 
 每篇论文只分配一个主类别，写入标量字符串字段 `category`。类别 ID 使用稳定的 lowercase-kebab-case；中英文名称及边界在本文件定义。中文名称为 4–6 个字，英文名称为 2–3 个词。类别数为 15，不设置含糊的 `other` 类，也不要求各类数量相等。
 
 ## 编码方法与依据
 
-逐篇阅读标题和 199 篇论文的摘要，依据主要研究问题、服务对象和核心贡献完成主题编码。其余 5 篇结合标题及下表列出的作者、机构或会议来源确认研究对象。
+逐篇阅读标题和 201 篇论文的摘要，依据主要研究问题、服务对象和核心贡献完成主题编码。其余 5 篇结合标题及下表列出的作者、机构或会议来源确认研究对象。
 
 判断顺序如下：
 
@@ -25,7 +25,7 @@
 | --- | --- | --- | ---: |
 | `sports-analytics` | Sports Analytics | 体育分析 | 40 |
 | `urban-geospatial` | Geospatial Analytics | 地理空间分析 | 27 |
-| `social-behavior` | Social Behavior | 社会行为 | 18 |
+| `social-behavior` | Social Behavior | 社会行为 | 19 |
 | `data-wrangling` | Data Wrangling | 数据整理 | 24 |
 | `visualization-design` | Visualization Design | 可视化设计 | 31 |
 | `time-series-analysis` | Time Series Analysis | 时序分析 | 7 |
@@ -35,7 +35,7 @@
 | `research-evaluation` | Research Evaluation | 研究评估 | 3 |
 | `multimodal-analytics` | Multimodal Analytics | 多模态分析 | 3 |
 | `model-mechanisms` | Model Mechanisms | 模型机理 | 10 |
-| `cultural-heritage` | Culture and Art | 文化艺术 | 9 |
+| `cultural-heritage` | Culture and Art | 文化艺术 | 10 |
 | `industrial-analytics` | Industrial Operations | 工业运营 | 10 |
 | `health-analytics` | Health Analytics | 健康分析 | 5 |
 
@@ -363,3 +363,5 @@
 | 202 | `public-attention-emotion-twitter` | Interplay between Public Attention and Public Emotion toward Multiple Social Issues on Twitter | `social-behavior` | 研究公众对多类社会议题的关注与情绪互动；原文：“public attention and public emotion”。 |
 | 203 | `immersive-urban-analytics-exploded-views` | Immersive urban analytics through exploded views | `urban-geospatial` | 通过分解视图处理城市三维环境中的分析与遮挡；原文：“Immersive urban analytics”。 |
 | 204 | `backdoorscope` | BackdoorScope: Visual Analytics of Internal Behaviors in LLMs under Backdoor Attacks | `model-mechanisms` | 诊断后门触发时语言模型推理过程中内部注意力的异常；[IEEE VIS 摘要](https://ieeevis.org/year/2026/program/content/d26baffc-e5d2-4cb3-b0b3-a6fd50176194/)：“white-box, inference-stage diagnosis of backdoor behaviors in LLMs”。 |
+| 205 | `paintecho` | PaintEcho: Bringing Paintings to Photos through Cross-domain Visual Exploration | `cultural-heritage` | 通过绘画与照片的匹配识别画中物种，探索历史绘画的风格演变；[IEEE VIS 摘要](https://ieeevis.org/year/2026/program/content/456f6cbb-9f66-435c-9aa3-d23b1fa0c036/)：“systematic stylistic shifts across historical masterpieces”。 |
+| 206 | `polarweather` | PolarWeather: Visual Analysis of Multi-Platform Polarization Dynamics on Social Media | `social-behavior` | 分析社交平台上对立群体的演变和互动；[IEEE VIS 摘要](https://ieeevis.org/year/2026/program/content/86ba53d8-5bbe-4f11-b727-d641f04ddcba/)：“explore multi-platform polarization dynamics”。 |
