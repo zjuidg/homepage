@@ -5327,5 +5327,55 @@
     "teaser": "source/projects/backdoorscope/backdoorscope.png",
     "paper": "source/projects/backdoorscope/backdoorscope.pdf",
     "system": "https://www.hzjia.website/backdoorscope"
+  },
+  {
+    "id": "paintecho",
+    "category": "cultural-heritage",
+    "title": "PaintEcho: Bringing Paintings to Photos through Cross-domain Visual Exploration",
+    "authors": [
+      "Yihan Gao",
+      "Tan Tang",
+      "Jianing Yin",
+      "Haobo Zheng",
+      "Tianyi Chen",
+      "Lu Ying",
+      "Yanhong Wu",
+      "Yingcai Wu"
+    ],
+    "venue": [
+      "IEEE TVCG",
+      "IEEE VIS 2026"
+    ],
+    "year": 2026,
+    "presentationDate": "2026-11-10",
+    "abstract": "PaintEcho helps art historians compare objects in paintings with photographs. Its matching model separates visual attributes so researchers can emphasize the ones relevant to a query. A radial view groups candidate matches by taxonomy, while an overview helps researchers spot recurring motifs and stylistic changes across paintings. The authors assess the matching model and show how the system supports species identification and the study of historical changes in painting style.",
+    "teaser": "source/projects/paintecho/paintecho.png",
+    "paper": "https://jianing-yin.com/papers/PaintEcho.pdf"
+  },
+  {
+    "id": "polarweather",
+    "category": "social-behavior",
+    "title": "PolarWeather: Visual Analysis of Multi-Platform Polarization Dynamics on Social Media",
+    "authors": [
+      "Jianing Yin",
+      "Tan Tang",
+      "Haobo Zheng",
+      "Buwei Zhou",
+      "Lu Ying",
+      "Songela Nurdawuliet",
+      "Yuan Tian",
+      "Tai-Quan Peng",
+      "Dazhen Deng",
+      "Yingcai Wu"
+    ],
+    "venue": [
+      "IEEE TVCG",
+      "IEEE VIS 2026"
+    ],
+    "year": 2026,
+    "presentationDate": "2026-11-12",
+    "abstract": "PolarWeather helps researchers examine how opposing groups form, shift, and interact across social media platforms. The system uses a weather map metaphor: colors encode stances, air masses represent polarization dynamics, and fronts show how those dynamics interact. Researchers can compare platforms, inspect how conflicts evolve, and develop hypotheses about the factors involved. The authors evaluate the system through case studies, expert interviews, and a user study.",
+    "teaser": "source/projects/polarweather/polarweather.png",
+    "paper": "https://jianing-yin.com/papers/PolarWeather.pdf"
   }
 ]
